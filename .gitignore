@@ -1,0 +1,12 @@
+node_modules/
+.next/
+npm-debug.log
+dist/
+node_modules/
+.next/
+dist/
+npm-debug.log
+node_modules/
+.next/
+dist/
+npm-debug.log
